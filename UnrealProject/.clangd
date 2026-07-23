@@ -1,0 +1,56 @@
+CompileFlags:
+  Add:
+    - -std=c++20
+    - -Wno-unknown-warning-option
+    - -DUE_BUILD_DEVELOPMENT=1
+    - -DWITH_EDITOR=1
+    - -DWITH_ENGINE=1
+    - -DUNICODE
+    - -D_UNICODE
+    - -DUBT_COMPILED_PLATFORM=Windows
+    - -I
+    - D:/UE_5.8/Engine/Source/Runtime/Core/Public
+    - -I
+    - D:/UE_5.8/Engine/Source/Runtime/Core/Internal
+    - -I
+    - D:/UE_5.8/Engine/Source/Runtime/CoreUObject/Public
+    - -I
+    - D:/UE_5.8/Engine/Source/Runtime/Engine/Public
+    - -I
+    - D:/UE_5.8/Engine/Source/Runtime/Engine/Classes
+    - -I
+    - D:/UE_5.8/Engine/Source/Runtime/InputCore/Classes
+    - -I
+    - D:/UE_5.8/Engine/Source/Runtime/InputCore/Public
+    - -I
+    - D:/UE_5.8/Engine/Plugins/EnhancedInput/Source/EnhancedInput/Public
+    - -I
+    - D:/UE_5.8/Engine/Source/Runtime/UMG/Public
+    - -I
+    - D:/UE_5.8/Engine/Source/Runtime/Slate/Public
+    - -I
+    - D:/UE_5.8/Engine/Source/Runtime/SlateCore/Public
+    - -I
+    - d:/gamekirill/UnrealProject/Source/UncleKirill
+    - -I
+    - d:/gamekirill/UnrealProject/Source/UncleKirill/Core
+    - -I
+    - d:/gamekirill/UnrealProject/Source/UncleKirill/Gameplay
+    - -I
+    - d:/gamekirill/UnrealProject/Source/UncleKirill/Story
+    - -I
+    - d:/gamekirill/UnrealProject/Source/UncleKirill/Player
+    - -I
+    - d:/gamekirill/UnrealProject/Source/UncleKirill/Challenges
+    - -I
+    - d:/gamekirill/UnrealProject/Source/UncleKirill/UI
+  CompilationDatabase: .
+
+Diagnostics:
+  # Пока нет *.generated.h (после первой сборки UHT) — шум от макросов UCLASS/GENERATED_BODY
+  Suppress:
+    - pp_file_not_found
+    - unknown_warning_option
+
+Index:
+  Background: Build

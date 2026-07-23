@@ -1,0 +1,57 @@
+# Unreal Engine
+UnrealProject/Binaries/
+UnrealProject/DerivedDataCache/
+UnrealProject/Intermediate/
+UnrealProject/Saved/
+UnrealProject/Packaged/
+UnrealProject/Build/
+UnrealProject/.vs/
+UnrealProject/*.sln
+UnrealProject/*.slnx
+UnrealProject/*.suo
+UnrealProject/*.VC.db
+UnrealProject/.vsconfig
+UnrealProject/*.xcodeproj/
+UnrealProject/*.xcworkspace/
+UnrealProject/FileOpenOrder/
+UnrealProject/*.sdf
+
+# Large local packages / caches
+UnrealProject/Content/Collections/
+**/__pycache__/
+*.pyc
+
+# Agent / tooling junk
+.swarm/
+.claude-flow/
+.cursor/
+*.rvf
+*.rvf.lock
+ruvector.db
+agentdb.*
+
+# Download / temp / logs
+_cc0_download/
+.tmp_*/
+*.log
+build_log.txt
+package_log.txt
+map_script_out.txt
+create_map_out.txt
+UnrealProject/Tools/*_log.txt
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+credentials.json
+
+# Heavy TTS binaries (download separately if needed)
+tts/voices/*.onnx
+tts/piper/

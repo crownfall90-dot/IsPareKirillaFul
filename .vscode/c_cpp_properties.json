@@ -1,0 +1,47 @@
+{
+	"configurations": [
+		{
+			"name": "UE5.8 Win64",
+			"includePath": [
+				"${workspaceFolder}/UnrealProject/Source/**",
+				"${workspaceFolder}/UnrealProject/Intermediate/Build/Win64/**",
+				"D:/UE_5.8/Engine/Source/**",
+				"D:/UE_5.8/Engine/Source/Runtime/Core/Public",
+				"D:/UE_5.8/Engine/Source/Runtime/CoreUObject/Public",
+				"D:/UE_5.8/Engine/Source/Runtime/Engine/Public",
+				"D:/UE_5.8/Engine/Source/Runtime/InputCore/Classes",
+				"D:/UE_5.8/Engine/Source/Runtime/InputCore/Public",
+				"D:/UE_5.8/Engine/Plugins/EnhancedInput/Source/EnhancedInput/Public",
+				"D:/UE_5.8/Engine/Source/Runtime/UMG/Public",
+				"D:/UE_5.8/Engine/Source/Runtime/Slate/Public",
+				"D:/UE_5.8/Engine/Source/Runtime/SlateCore/Public",
+				"D:/UE_5.8/Engine/Source/Runtime/AIModule/Classes",
+				"D:/UE_5.8/Engine/Source/Runtime/GameplayTags/Classes"
+			],
+			"defines": [
+				"UE_BUILD_DEVELOPMENT=1",
+				"WITH_EDITOR=1",
+				"WITH_ENGINE=1",
+				"WITH_UNREAL_DEVELOPER_TOOLS=1",
+				"WITH_PLUGIN_SUPPORT=1",
+				"UNICODE",
+				"_UNICODE",
+				"UBT_COMPILED_PLATFORM=Windows",
+				"UBT_COMPILED_ARCHITECTURE=x64"
+			],
+			"windowsSdkVersion": "10.0.22621.0",
+			"compilerPath": "cl.exe",
+			"cStandard": "c17",
+			"cppStandard": "c++20",
+			"intelliSenseMode": "windows-msvc-x64",
+			"browse": {
+				"path": [
+					"${workspaceFolder}/UnrealProject/Source",
+					"D:/UE_5.8/Engine/Source"
+				],
+				"limitSymbolsToIncludedHeaders": true
+			}
+		}
+	],
+	"version": 4
+}
